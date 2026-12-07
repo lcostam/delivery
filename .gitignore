@@ -21,6 +21,7 @@ env/
 *.sqlite
 *.sqlite3
 *.log
+ 
 
 # Build and packaging output
 build/
